@@ -1,0 +1,197 @@
+<web-quiz-project>
+
+<head>
+
+<title>Web Quiz Project</title>
+
+<style>
+
+body{
+background-color:#eef2f7;
+font-family:Arial;
+padding:20px;
+}
+
+.container{
+background:white;
+padding:25px;
+border-radius:15px;
+max-width:600px;
+margin:auto;
+box-shadow:0 0 10px gray;
+}
+
+h1{
+text-align:center;
+color:#0047ab;
+}
+
+h3{
+color:#333;
+}
+
+button{
+background-color:#0047ab;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background-color:#003080;
+}
+
+#result{
+margin-top:20px;
+color:green;
+font-size:22px;
+text-align:center;
+}
+
+.creator{
+text-align:center;
+color:gray;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Web Quiz Project</h1>
+
+<p class="creator">
+Created by Mariam Khaled Ezzat Abuelsoud
+</p>
+
+<hr>
+
+<h3>1. What does HTML stand for?</h3>
+
+<input type="radio" name="q1" value="correct">
+Hyper Text Markup Language <br>
+
+<input type="radio" name="q1" value="wrong">
+Home Tool Markup Language <br><br>
+
+
+<h3>2. CSS is used for?</h3>
+
+<input type="radio" name="q2" value="correct">
+Styling Web Pages <br>
+
+<input type="radio" name="q2" value="wrong">
+Making Games <br><br>
+
+
+<h3>3. JavaScript is used for?</h3>
+
+<input type="radio" name="q3" value="correct">
+Adding Interaction to Websites <br>
+
+<input type="radio" name="q3" value="wrong">
+Repairing Computers <br><br>
+
+
+<h3>4. Cloud Computing means?</h3>
+
+<input type="radio" name="q4" value="correct">
+Using Services Over The Internet <br>
+
+<input type="radio" name="q4" value="wrong">
+Building Houses <br><br>
+
+
+<h3>5. Which language is used for web page structure?</h3>
+
+<input type="radio" name="q5" value="correct">
+HTML <br>
+
+<input type="radio" name="q5" value="wrong">
+Python <br><br>
+
+
+<h3>6. Which tag is used for images in HTML?</h3>
+
+<input type="radio" name="q6" value="correct">
+img <br>
+
+<input type="radio" name="q6" value="wrong">
+table <br><br>
+
+
+<button onclick="showResult()">
+Submit Answers
+</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+
+<script>
+
+function showResult(){
+
+let score = 0;
+
+let q1 =
+document.querySelector('input[name="q1"]:checked');
+
+let q2 =
+document.querySelector('input[name="q2"]:checked');
+
+let q3 =
+document.querySelector('input[name="q3"]:checked');
+
+let q4 =
+document.querySelector('input[name="q4"]:checked');
+
+let q5 =
+document.querySelector('input[name="q5"]:checked');
+
+let q6 =
+document.querySelector('input[name="q6"]:checked');
+
+
+if(q1 && q1.value=="correct"){
+score++;
+}
+
+if(q2 && q2.value=="correct"){
+score++;
+}
+
+if(q3 && q3.value=="correct"){
+score++;
+}
+
+if(q4 && q4.value=="correct"){
+score++;
+}
+
+if(q5 && q5.value=="correct"){
+score++;
+}
+
+if(q6 && q6.value=="correct"){
+score++;
+}
+
+
+document.getElementById("result").innerHTML =
+"Your Score Is " + score + " / 6";
+
+}
+
+</script>
+
+</body>
+
+</html>
